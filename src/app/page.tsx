@@ -57,27 +57,27 @@ export default function LandingPage() {
       ]}
       slides={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg?_wi=1",
           imageAlt: "Product 1",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg?_wi=2",
           imageAlt: "Product 2",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg?_wi=3",
           imageAlt: "Product 3",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg?_wi=4",
           imageAlt: "Product 4",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg?_wi=5",
           imageAlt: "Product 5",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg?_wi=6",
           imageAlt: "Product 6",
         },
       ]}
@@ -245,7 +245,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/international-people-autumn-city_1157-31487.jpg?_wi=7"
       columns={[
         {
           title: "Store",
